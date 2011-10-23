@@ -140,6 +140,71 @@ A classic example of this relation are tags.  Something has tags, those can be c
 
 This solution is a bit more complicated, because there is a bit more javascript involved here.
 
+
+The models:
+
+    class Project < ActiveRecord::Base
+      has_many :project_tags
+      has_many :tags, :through => :project_tags, :class_name => 'Tag'
+
+      accepts_nested_attributes_for :tags
+      accepts_nested_attributes_for :project_tags
+    end
+ 
+    class ProjectTag < ActiveRecord::Base
+      belongs_to :tag
+      belongs_to :project
+
+      accepts_nested_attributes_for :tag, :reject_if => :all_blank
+    end
+
+    class Tag < ActiveRecord::Base
+    end
+
+
+inside the `projects/_form.html.slim` add:
+
+    #tags
+      = f.simple_fields_for :project_tags do |project_tag|
+        = render 'project_tag_fields', :f => project_tag
+      = link_to_add_association 'add a tag', f, :project_tags
+
+Create a file `projects/_project_tag_fields.html.slim` containing: 
+
+
+    .nested-fields.project-tag-fields
+      #tag_from_list
+        = f.association :tag, :collection => Tag.all(:order => 'name'), :prompt => 'Choose an existing tag'
+      = link_to_add_association 'or create a new tag', f, :tag
+      = link_to_remove_association "remove tag", f
+
+And create another file `projects/_tag_fields.html.slim`:
+
+    .nested-fields
+      = f.input :name, :hint => 'how should it be tagged'
+
+When entering all this, it should be working, but it looks a bit confusing. The dropdown box does not disappear (as before). So we need the following bit of javascript to `projects.js`:
+
+    $("#tags a.add_fields").
+      data("association-insertion-position", 'before').
+      data("association-insertion-node", 'this');
+
+    $('#tags').bind('insertion-callback',
+         function() {
+             $(".project-tag-fields a.add_fields").
+                 data("association-insertion-position", 'before').
+                 data("association-insertion-node", 'this');
+             $('.project-tag-fields').bind('insertion-callback',
+                  function() {
+                    $(this).children("#tag_from_list").remove();
+                    $(this).children("a.add_fields").hide();
+                  });
+         });
+
+
+While this javascript is doing almost the same as with the `:belongs_to` it is a bit more complicated, because the tag-partial is not yet inside in the page, so the neither is the parent-div. Once that is clear, it is actually quite obvious what it does. I hope. Upon insertion of a new (project)tag, it also adds the callbacks for the insertion and removal of a new tag. 
+
+
 # Example Code
 
 All these examples are demonstrated in a working project: [cocoon-simple-form-demo](http://github.com/nathanvda/cocoon_simple_form_demo).
