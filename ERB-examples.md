@@ -1,0 +1,41 @@
+## Usage
+
+> This is the same section from the README but translated to ERB, just in case HAML is unknown or unfamiliar.
+> Please compare the following code-morcels with HAML, and I hope it will urge you to go learn HAML :)
+
+
+### Using formtastic
+
+Inside our `projects/_form` partial we then write:
+
+````haml
+<% f.inputs do %>
+  <%= f.input :name %>
+  <%= f.input :description %>
+  <h3>Tasks</h3>
+  <div id='tasks'>
+    <%= f.semantic_fields_for :tasks do |task| %>
+      <%= render 'task_fields', :f => task %>
+    <div class='links'>
+      <%= link_to_add_association 'add task', f, :tasks %>
+    </div>
+  <% end %>
+  <% f.buttons do %>
+    <%= f.submit 'Save' %>
+  <% end %>
+<% end %>
+````
+
+and inside the `_task_fields` partial we write:
+
+````erb
+<div class='nested-fields'>
+  <%= f.inputs do %>
+    <%= f.input :description %>
+    <%= f.input :done, :as => :boolean %>
+    <%= link_to_remove_association "remove task", f %>
+  <% end %>
+</div>
+````
+
+That is all there is to it!
