@@ -1,0 +1,1 @@
+See [stackoverflow answer](http://stackoverflow.com/questions/12934925/cocoon-add-association-how-to-limit-number-of-associations).
