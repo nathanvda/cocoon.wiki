@@ -117,12 +117,12 @@ So we need to add a bit of extra javascript. Open up `app\javascripts\projects.j
         data("association-insertion-position", 'before').
         data("association-insertion-node", 'this');
 
-      $('#owner').bind('insertion-callback',
+      $('#owner').bind('cocoon:after-insert',
          function() {
            $("#owner_from_list").hide();
            $("#owner a.add_fields").hide();
          });
-      $('#owner').bind("removal-callback",
+      $('#owner').bind("cocoon:after-remove",
          function() {
            $("#owner_from_list").show();
            $("#owner a.add_fields").show();
