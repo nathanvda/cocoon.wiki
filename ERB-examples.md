@@ -8,7 +8,7 @@
 
 Inside our `projects/_form` partial we then write:
 
-````haml
+````erb
 <% f.inputs do %>
   <%= f.input :name %>
   <%= f.input :description %>
