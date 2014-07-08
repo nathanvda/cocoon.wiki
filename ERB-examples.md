@@ -16,10 +16,11 @@ Inside our `projects/_form` partial we then write:
   <div id='tasks'>
     <%= f.semantic_fields_for :tasks do |task| %>
       <%= render 'task_fields', :f => task %>
+    <% end %>
     <div class='links'>
       <%= link_to_add_association 'add task', f, :tasks %>
     </div>
-  <% end %>
+  </div>
   <% f.buttons do %>
     <%= f.submit 'Save' %>
   <% end %>
