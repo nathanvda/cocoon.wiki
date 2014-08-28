@@ -58,7 +58,7 @@ class SubTask < ActiveRecord::Base
 end
 ```
 
-Edit the `projects\_task_fields.html.slim` :
+Edit the `projects_task_fields.html.slim` :
 
     .nested-fields
       = f.input :name
@@ -71,7 +71,7 @@ Edit the `projects\_task_fields.html.slim` :
           = link_to_add_association 'add sub-task', f, :sub_tasks, :render_options => { :wrapper => 'inline' }
       = link_to_remove_association "remove task", f
 
-and add the view `projects\_sub_tasks.html.slim` (which bears a lot of ressemblance to the previous tasks-partial):
+and add the view `projects_sub_tasks.html.slim` (which bears a lot of ressemblance to the previous tasks-partial):
 
     .nested-fields
       = f.input :name
