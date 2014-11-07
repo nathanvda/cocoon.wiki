@@ -99,7 +99,7 @@ inside the `_projects/_form.html.slim` we add the following:
 
     #owner
       #owner_from_list
-        = f.association :owner, :collection => Person.all(:order => 'name'), :prompt => 'Choose an existing owner'
+        = f.association :owner, :collection => Person.order(:name), :prompt => 'Choose an existing owner'
       = link_to_add_association 'add a new person as owner', f, :owner
 
 Here we use the built-in way from `simple_form` to select an association from a look-up list: `f.association`. But secondly, we place the `link_to_add_association` that will render the partial `projects/_owner_fields.html.slim` and create a new `Person` and link to him.
