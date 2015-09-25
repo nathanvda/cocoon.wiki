@@ -39,4 +39,38 @@ and inside the `_task_fields` partial we write:
 </div>
 ````
 
+
+### Using SimpleForm
+
+Inside our `projects/_form` partial we then write:
+
+````erb
+<% f.inputs do %>
+  <%= f.input :name %>
+  <%= f.input :description %>
+  <h3>Tasks</h3>
+  <div id='tasks'>
+    <%= f.simple_fields_for :tasks do |task| %>
+      <%= render 'task_fields', :f => task %>
+    <% end %>
+    <div class='links'>
+      <%= link_to_add_association 'add task', f, :tasks %>
+    </div>
+  </div>
+  <% f.buttons do %>
+    <%= f.submit 'Save' %>
+  <% end %>
+<% end %>
+````
+
+and inside the `_task_fields` partial we write:
+
+````erb
+<div class='nested-fields'>
+    <%= f.input :description %>
+    <%= f.input :done, :as => :boolean %>
+    <%= link_to_remove_association "remove task", f %>
+</div>
+````
+
 That is all there is to it!
