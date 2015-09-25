@@ -9,20 +9,22 @@
 Inside our `projects/_form` partial we then write:
 
 ````erb
-<% f.inputs do %>
-  <%= f.input :name %>
-  <%= f.input :description %>
-  <h3>Tasks</h3>
-  <div id='tasks'>
-    <%= f.semantic_fields_for :tasks do |task| %>
-      <%= render 'task_fields', :f => task %>
-    <% end %>
-    <div class='links'>
-      <%= link_to_add_association 'add task', f, :tasks %>
+<%= semantic_form_for @project do |f| %>
+  <% f.inputs do %>
+    <%= f.input :name %>
+    <%= f.input :description %>
+    <h3>Tasks</h3>
+    <div id='tasks'>
+      <%= f.semantic_fields_for :tasks do |task| %>
+        <%= render 'task_fields', :f => task %>
+      <% end %>
+      <div class='links'>
+        <%= link_to_add_association 'add task', f, :tasks %>
+      </div>
     </div>
-  </div>
-  <% f.buttons do %>
-    <%= f.submit 'Save' %>
+    <% f.buttons do %>
+      <%= f.submit 'Save' %>
+    <% end %>
   <% end %>
 <% end %>
 ````
@@ -45,7 +47,7 @@ and inside the `_task_fields` partial we write:
 Inside our `projects/_form` partial we then write:
 
 ````erb
-<% f.inputs do %>
+<%= simple_form_for @project do |f| do %>
   <%= f.input :name %>
   <%= f.input :description %>
   <h3>Tasks</h3>
