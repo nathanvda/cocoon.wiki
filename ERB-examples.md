@@ -47,7 +47,7 @@ and inside the `_task_fields` partial we write:
 Inside our `projects/_form` partial we then write:
 
 ````erb
-<%= simple_form_for @project do |f| do %>
+<%= simple_form_for @project do |f| %>
   <%= f.input :name %>
   <%= f.input :description %>
   <h3>Tasks</h3>
