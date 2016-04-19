@@ -3,11 +3,11 @@ This script hides or shows the 'Add new' link depending on how many nested field
 ```javascript
 $(function() {
   // limits the number of categories
-  $('#categories').bind('cocoon:after-insert', function() {
+  $('#categories').on('cocoon:after-insert', function() {
     check_to_hide_or_show_add_link();
   });
 
-  $('#categories').bind('cocoon:after-remove', function() {
+  $('#categories').on('cocoon:after-remove', function() {
     check_to_hide_or_show_add_link();
   });
 
