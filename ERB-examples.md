@@ -80,7 +80,7 @@ and inside the `_task_fields` partial we write:
 Inside our `projects/_form` partial we then write:
 
 ````erb
-<%= form_for @project do |f| do %>
+<%= form_for @project do |f| %>
   <div class="field">
     <%= f.label :name %>
     <br/>
