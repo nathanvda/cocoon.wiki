@@ -179,7 +179,7 @@ Create a file `projects/_project_tag_fields.html.slim` containing:
 
 
     .nested-fields.project-tag-fields
-      #tag_from_list
+      .tag_from_list
         = f.association :tag, :collection => Tag.all(:order => 'name'), :prompt => 'Choose an existing tag'
       = link_to_add_association 'or create a new tag', f, :tag
       = link_to_remove_association "remove tag", f
@@ -203,7 +203,7 @@ $('#tags').on('cocoon:after-insert',
              data("association-insertion-node", 'this');
          $('.project-tag-fields').on('cocoon:after-insert',
               function() {
-                $(this).children("#tag_from_list").remove();
+                $(this).children(".tag_from_list").remove();
                 $(this).children("a.add_fields").hide();
               });
      });
