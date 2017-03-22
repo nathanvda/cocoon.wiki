@@ -38,6 +38,7 @@ _How to recognize_
 
 * You used a rails version 2 or 3 guide (pre-2014 date normally)
 * Your Jquery stuff (dynamic forms and effects, etc) work, looks pretty & return in console
+* See main guide for trouble shooting this type of issue - https://github.com/nathanvda/cocoon#strong-parameters-gotcha
 
 ---
 
