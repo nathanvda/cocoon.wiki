@@ -1,12 +1,6 @@
 # Cocoon trouble shooting stuff ...
 
-_break down of document..._
-
-* List of common issues for Cocoon
-  *  List of subclasses of these problems - for the intermediate users to jump ahead
-* How to work the process to trouble shoot for Cocoon
-
-_...end the break down, begin the document_
+_for trouble shooting help, please see the_ [Readme](https://github.com/nathanvda/cocoon)  
 
 ### Entries not saving - also known as "Mass assignment protection"
 
