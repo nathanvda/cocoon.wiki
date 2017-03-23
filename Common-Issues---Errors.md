@@ -1,11 +1,6 @@
 
 
-For trouble shooting help, please see the ...
-
-* Trouble shooting guide for Jquery - [Jquery Trouble shooting](https://github.com/nathanvda/cocoon/wiki/Trouble-shooting:-Jquery-issues)
-* Strong Parameters 
-  * Cocoon - [Readme](https://github.com/nathanvda/cocoon) - pay attention to the nesting
-  * Official Rails - [Scroll to 4.5.2 Nested Parameters](http://edgeguides.rubyonrails.org/action_controller_overview.html#strong-parameters)  
+For trouble shooting help, please see the end ...
 
 
 ### Entries not saving - also known as "Mass assignment protection"
@@ -51,7 +46,14 @@ _Classes of Jquery issues_
     * Sudden flashes or effects
     * Most of the time there is no sign, your cocoon fields will appear, but none of the effects will work
 
+---
 
+Resources ...
+
+* Trouble shooting guide for Jquery - [Jquery Trouble shooting](https://github.com/nathanvda/cocoon/wiki/Trouble-shooting:-Jquery-issues)
+* Strong Parameters 
+  * Cocoon - [Readme](https://github.com/nathanvda/cocoon) - pay attention to the nesting
+  * Official Rails - [Scroll to 4.5.2 Nested Parameters](http://edgeguides.rubyonrails.org/action_controller_overview.html#strong-parameters)  
 
 
 
