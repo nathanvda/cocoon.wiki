@@ -1,8 +1,17 @@
-Welcome to the cocoon wiki!
+Welcome to the Cocoon Gem wiki!
 
-The intention is to collect some interesting articles and recurring questions here.
+_The intention is to collect some interesting articles and recurring questions here._
 
+### How To 
 
 * [A guide to doing nested forms](https://github.com/nathanvda/cocoon/wiki/A-guide-to-doing-nested-model-forms)
-* [the examples from documentation in ERB](https://github.com/nathanvda/cocoon/wiki/ERB-examples)
-* [how to limit number of children](https://github.com/nathanvda/cocoon/wiki/How-to-limit-the-number-of-nested-fields)
+* [How to limit number of children](https://github.com/nathanvda/cocoon/wiki/How-to-limit-the-number-of-nested-fields)
+
+### Demo Projects
+* [Examples from documentation in ERB](https://github.com/nathanvda/cocoon/wiki/ERB-examples)
+* [Slim / Simple_form demo](https://github.com/nathanvda/cocoon_simple_form_demo)
+* [Haml / Formtastic Demo](https://github.com/nathanvda/cocoon_formtastic_demo)
+
+### Trouble shooting
+* [List of common issues / errors when setting up Cocoon](https://github.com/nathanvda/cocoon/wiki/Common-Issues---Errors)
+* [Trouble shooting Jquery issues with Cocoon](https://github.com/nathanvda/cocoon/wiki/Trouble-shooting:-Jquery-issues)
