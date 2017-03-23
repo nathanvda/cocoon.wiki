@@ -1,6 +1,12 @@
-# Cocoon trouble shooting stuff ...
+# Common Cocoon issues ...
 
-_for trouble shooting help, please see the_ ... [Readme](https://github.com/nathanvda/cocoon)  
+For trouble shooting help, please see the ...
+
+* Trouble shooting guide for Jquery - [Jquery Trouble shooting](https://github.com/nathanvda/cocoon/wiki/Trouble-shooting:-Jquery-issues)
+* Strong Parameters 
+  * Cocoon - [Readme](https://github.com/nathanvda/cocoon) - pay attention to the nesting
+  * Official Rails - [Scroll to 4.5.2 Nested Parameters](http://edgeguides.rubyonrails.org/action_controller_overview.html#strong-parameters)  
+
 
 ### Entries not saving - also known as "Mass assignment protection"
 
@@ -32,11 +38,12 @@ _Classes of Jquery issues_
   *  lack of `javascript_include_tag`
   *  too many gemfile entries of the different Jquery libraries
   *  Use of CDN alongside gemfile or Jquery file stored on your server in `app/assets/javascript or even <script> in the views
-  *  `javascript_include_tag` not side the header or header tag not closed
-  *  lack of `//= .` at the end of the `application.js`
-  *  your files are not in the `app/assets/javascript` directory to be included
-  *  new changes aren't being reflected in the Chrome web browser `elements` or the code base via web
-  *  automatically generated `.coffee` files in the assets directory, conflicting with `.js` files if you don't use coffeescript
+  * `javascript_include_tag` not side the header or header tag not closed
+  * lack of `//= .` at the end of the `application.js`
+  * your files are not in the `app/assets/javascript` directory to be included
+  * new changes aren't being reflected in the Chrome web browser `elements` or the code base via web
+  * automatically generated `.coffee` files in the assets directory, conflicting with `.js` files if you don't use coffeescript
+  * Sporadic or random issues
 
 * Non-responsive / Conflicts
   * Duplicates of the Jquery source files
