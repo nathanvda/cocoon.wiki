@@ -4,6 +4,7 @@ _The intention is to collect some interesting articles and recurring questions h
 
 ### How To 
 
+* [Install Cocoon](https://github.com/nathanvda/cocoon#installation)
 * [A guide to doing nested forms](https://github.com/nathanvda/cocoon/wiki/A-guide-to-doing-nested-model-forms)
 * [How to limit number of children](https://github.com/nathanvda/cocoon/wiki/How-to-limit-the-number-of-nested-fields)
 
