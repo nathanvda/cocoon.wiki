@@ -14,5 +14,5 @@ _The intention is to collect some interesting articles and recurring questions h
 * [Haml / Formtastic Demo](https://github.com/nathanvda/cocoon_formtastic_demo)
 
 ### Trouble shooting
-* [List of common issues / errors when setting up Cocoon](https://github.com/nathanvda/cocoon/wiki/Common-Issues---Errors)
+* [List of common issues / errors when setting up Cocoon](https://github.com/nathanvda/cocoon/wiki/Common-Issues--&-Errors)
 * [Trouble shooting Jquery issues with Cocoon](https://github.com/nathanvda/cocoon/wiki/Trouble-shooting:-Jquery-issues)
