@@ -78,7 +78,7 @@ Congratulations - you installed the Jquery right & there's no conflicts.  It is 
 It's likely a conflict with your Jquery or javascript somewhere in the project.  To test this ...
  * Check the gemfile for having multiple versions of Jquery libraries & comment out the duplicates
    * At this point, if I'm doing raw JavaScript or Jquery files, I will comment out `gem coffee-rails` in my gemfile (be sure to `bundle update`)
-   * If not sure they are duplicating read the git repo & search for closed issues between the two gems
+   * If not sure they are duplicating read the github repository & search for closed issues between the two gems you are using that both utilize Jquery.
  * Ensure no extra scripts being loaded in the views, I use `grep -r 'script' /app` & check any spot that it finds.  Just comment the view's `<script>` (along with any code here) `</script>` out or store them in a blank file as the `.erb` format does not comment out very well sometimes.
  * Pull all the entries from the `app/assets/javascript/application.js` and put them in a blank file to add back in to the `application.js` later.  Below is the bare minimum of files I use in the in the `application.js`.
 
