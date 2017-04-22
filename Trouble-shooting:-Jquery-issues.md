@@ -10,7 +10,7 @@ Jquery scripts can be located almost anywhere in Rails projects, mostly it's a c
 Specifically, ...
 1. Rails hits the `javascript_include_tag 'application'` line in the `/app/views/layout/application.html.erb`
 1. Then looks for the `application.js` in the `app/assets/javascript/appliction.js`
-1. Finally, the `application.js` loads all the JavaScript files located in the `app/assets/javascript` directory.
+1. Finally, the `application.js` loads all the JavaScript files located in the `app/assets/javascript` directory via the `//= require_tree .` entry at the bottom of the file.
 
 _Asset Pipeline is described offically here ..._ [Rails Guides:  Asset Pipeline](http://guides.rubyonrails.org/asset_pipeline.html)
 
