@@ -16,6 +16,8 @@ _Asset Pipeline is described offically here ..._ [Rails Guides:  Asset Pipeline]
 
 ## How to trouble shoot Cocoon & Jquery issues
 
+* Check your application on a different browser
+* Check your application on a different computer
 * Check if the issue is a loading issue 
 * Check if the issue is a possible Jquery library conflict
 * Check if it's a syntax error
