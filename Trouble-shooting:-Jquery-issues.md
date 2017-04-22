@@ -91,7 +91,7 @@ It's likely a conflict with your Jquery or javascript somewhere in the project. 
 
 * In the `app/views/layouts/application.html.erb`
   * Use `javascript_include_tag` to include a CDN version of Jquery library.
-    * How to use a CDN here: `https://code.jquery.com/`) 
+    * Latest Jquery CDN here: `https://code.jquery.com/`) 
   * How to use it here: `https://jquery.com/download/#using-jquery-with-a-cdn`
 
 ---
