@@ -1,5 +1,5 @@
 
-_Please note:  This is written for beginner programmers ... see [[Common Issues  & Errors]] to get a list of issues in the short form._
+_Please note:  This is written for beginner programmers ... see [Common Issues  & Errors](https://github.com/nathanvda/cocoon/wiki/Common-Issues--&-Errors) to get a list of issues in the short form._
 
 ---
 
