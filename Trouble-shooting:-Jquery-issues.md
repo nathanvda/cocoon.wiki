@@ -80,6 +80,7 @@ Congratulations - you installed the Jquery right & there's no conflicts.  It is 
 #### If the Jquery doesn't output your string...
 
 It's likely a conflict with your Jquery or javascript somewhere in the project.  To test this ...
+ * Try using [stopPropagation](https://api.jquery.com/event.stoppropagation/). It should go near the top of the function definition that needs to run.
  * Check the gemfile for having multiple versions of Jquery libraries & comment out the duplicates
    * At this point, if I'm doing raw JavaScript or Jquery files, I will comment out `gem coffee-rails` in my gemfile (be sure to `bundle update`)
    * If not sure they are duplicating read the github repository & search for closed issues between the two gems you are using that both utilize Jquery.
