@@ -3,7 +3,7 @@
 For trouble shooting help, please see the end ...
 
 
-### Entries not saving - also known as "Mass assignment protection"
+### Entries not saving - also known as "Mass assignment protection", or "Strong Param(s)" / "Strong Parameters"
 
 There are mass assignment checks in rails.  Rails 4 & 5 use Strong Parameters.  Older versions of Rails used `attr_accessible`.
 
