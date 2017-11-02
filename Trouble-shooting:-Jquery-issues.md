@@ -19,9 +19,9 @@ _Asset Pipeline is described offically here ..._ [Rails Guides:  Asset Pipeline]
 * Check your application on a different browser
 * Check your application on a different computer
 * Check if the issue is a loading issue 
-* Check if the previous jquery is hanging
 * Check if the issue is a possible Jquery library conflict
 * Check if it's a syntax error
+* Check if the previous jquery is hanging
 
 ### Are the Jquery files loading?
 
@@ -33,6 +33,7 @@ First we need to decide if it's a loading issue...
     *  On the page near your fields, Right click & select `Inspect`
 * Check the `elements` section in the upper right for your javascript file names. You should see the Cocoon was loaded under the `elements` section. 
 * If you wrote custom callbacks - then check next to the `element`, for the `callback` section to see if those registered in the web console.
+
 
 _Please note, just because you are seeing things in the `elements`, it does not necessarily mean the Jquery code you wrote is firing!_
 
@@ -54,7 +55,7 @@ _Please note, just because you are seeing things in the `elements`, it does not 
 
 #### If the asset is loading in the Chrome web browser `elements` section, we know it's either a conflict or a syntax issue
  * Insert a link in the in the `app/assets/javascript/application.js` to a file.  
- * Make a file to hold my test code.  I name my file `app/assets/javascript/test.js`
+ * Make a file to hold my test code.  I name my file `app/assets/javascript/test.js`.  Make sure rails doesn't rename the file after you save it, as certain parts of rails play with the assets directory.
  * The file should log / output to console. 
  * In it you need this code snippet if not using turbolinks ...
 
