@@ -59,9 +59,7 @@ Inside our `projects/_form` partial we then write:
       <%= link_to_add_association 'add task', f, :tasks %>
     </div>
   </div>
-  <% f.buttons do %>
-    <%= f.submit 'Save' %>
-  <% end %>
+  <%= f.submit 'Save' %>
 <% end %>
 ````
 
@@ -100,9 +98,7 @@ Inside our `projects/_form` partial we then write:
       <%= link_to_add_association 'add task', f, :tasks %>
     </div>
   </div>
-  <% f.buttons do %>
-    <%= f.submit 'Save' %>
-  <% end %>
+  <%= f.submit 'Save' %>
 <% end %>
 ````
 
