@@ -12,6 +12,8 @@ All this examples start from the `project`, so we will just start with a dummy p
 
 That's all we need to get started. In these examples i am using `simple_form` and `slim`.
 
+Please note that if you use a different locale, have your inflections set up so `models.pluralize` and `model.singularize` output what you expect them to do. The helper link_to_add_association leans on this.
+
 # The simple `:has_many`
 
 The simple `:has_many` is the most occuring relation (unfortunately no scientific data to back that up). The simple `:has_many` is the typical relation where the child cannot exist without the parent, and where each child can have only one parent. A typical example is the project and his tasks. Each task is unique, each task only exists because of the project. If the project is gone, so are the tasks.
