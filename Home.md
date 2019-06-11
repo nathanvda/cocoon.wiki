@@ -7,6 +7,7 @@ _The intention is to collect some interesting articles and recurring questions h
 * [Install Cocoon](https://github.com/nathanvda/cocoon#installation)
 * [A guide to doing nested forms](https://github.com/nathanvda/cocoon/wiki/A-guide-to-doing-nested-model-forms)
 * [How to limit number of children](https://github.com/nathanvda/cocoon/wiki/How-to-limit-the-number-of-nested-fields)
+* [Make the first field appear by default](https://github.com/nathanvda/cocoon/wiki/Make-the-first-field-appear-by-default)
 
 ### Demo Projects
 * [Examples from documentation in ERB](https://github.com/nathanvda/cocoon/wiki/ERB-examples)
