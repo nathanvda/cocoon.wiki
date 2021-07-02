@@ -6,3 +6,24 @@ For `has_one` association there is one catch. You (probably) have to define `for
 ```
 
 It's easy to overlook this info in the documentation. See also https://github.com/nathanvda/cocoon/pull/247 for more details.
+
+You can use css to automatically hide/show your 'Add Association' button based on whether there is currently a visible association with something like the following:
+
+
+```
+//This hides the add_association button if there is a .nested-fields which isn't hidden
+.nested-fields:not([style*="display: none;"]) ~ .links.max-one-association {
+	display: none;
+}
+```
+
+where your form is showing the association with something like the following:
+
+```
+  %h5 Bar
+  .form-group
+    = f.fields_for :bar do |bar_form|
+      = render 'bar_fields', f: bar_form
+    .links.max-one-association
+      = link_to_add_association 'add Bar', f, :bar, force_non_association_create: true
+```
