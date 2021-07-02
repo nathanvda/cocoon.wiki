@@ -14,7 +14,7 @@ $(function() {
   check_to_hide_or_show_add_link();
 
   function check_to_hide_or_show_add_link() {
-    if ($('#categories .nested-fields').length == 5) {
+    if ($('#categories .nested-fields:visible').length == 5) {
       $('#add-category a').hide();
     } else {
       $('#add-category a').show();
